@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>지렁이 게임</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <div class="game-header">
+      <div class="info-box">
+        <span class="label">점수</span>
+        <span class="value" id="score">0</span>
+      </div>
+      <div class="info-box">
+        <span class="label">레벨</span>
+        <span class="value" id="level">1</span>
+        <span class="sub">/ 10</span>
+      </div>
+      <div class="info-box">
+        <span class="label">길이</span>
+        <span class="value" id="length">3</span>
+        <span class="sub">/ 53</span>
+      </div>
+      <div class="info-box">
+        <span class="label">속도</span>
+        <span class="value" id="speed">500</span>
+        <span class="sub">ms</span>
+      </div>
+    </div>
+
+    <div class="board-wrap">
+      <canvas id="game-canvas"></canvas>
+      <!-- 오버레이: 시작/종료/클리어 -->
+      <div class="overlay" id="overlay">
+        <div class="overlay-content" id="overlay-content">
+          <h1 id="overlay-title">지렁이 게임</h1>
+          <p id="overlay-msg">방향키로 지렁이를 조종하세요.<br>먹이를 먹어 길이 30을 달성하면 클리어!</p>
+          <button id="btn-start">게임 시작</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
